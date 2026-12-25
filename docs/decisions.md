@@ -55,8 +55,8 @@ disappears: a folded box keeps its title.
 
 **20. Notes stay in the browser,** and can be copied or downloaded as a text file.
 
-**21. Its own repository, the same address.** Mizan and the portfolio are separate projects. Cloudflare sends
-everything below `/lab/mizan` to this one. Each can change, break and be undone without the other, and
+**21. Its own repository, the same address.** Mizan and the portfolio are separate projects. The portfolio
+is on Vercel and passes everything below `/lab/mizan` on to this one, on Cloudflare. Each can change, break and be undone without the other, and
 no second domain is needed. The price: colors and the bar on top exist twice.
 
 **22. Plain files, no server.** `next build` writes finished pages to `out/`. Nothing runs on Cloudflare, so there is

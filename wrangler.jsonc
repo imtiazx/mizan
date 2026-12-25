@@ -3,8 +3,8 @@
   // The name in the Cloudflare dashboard must be the same.
   "name": "mizan",
   "compatibility_date": "2026-12-01",
-  // Everything below this address belongs to Mizan. The rest of imtiazx.com stays with the portfolio.
-  "routes": [{ "pattern": "imtiazx.com/lab/mizan*", "zone_name": "imtiazx.com" }],
+  // The Worker's own address. Visitors don't see it: the portfolio on Vercel passes imtiazx.com/lab/mizan on to it.
+  "routes": [{ "pattern": "mizan.imtiazx.com", "custom_domain": true }],
   "workers_dev": false,
   "assets": {
     "directory": "./out",
