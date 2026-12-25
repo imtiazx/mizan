@@ -1,0 +1,581 @@
+/* The look of imtiazx.com: colors, type, buttons and the bar on top. Mizan's own styles are in mizan.css.
+   If the portfolio changes its colors, copy the tokens below. */
+
+/* ------------------------------------------------------------------ tokens */
+
+:root {
+  color-scheme: light;
+  --bg: #ffeee1;
+  --panel: #ffdfc8;
+  --ink: #2a130a;
+  --soft: #74503d;
+  --faint: #d3a184;
+  --line: #f2c9ad;
+  --brand: #ea4f0c;
+  --brand-text: #b83a06;
+  --wash: radial-gradient(90vw 70vh at 88% -8%, #ffc79c 0%, transparent 65%),
+    radial-gradient(70vw 60vh at -10% 100%, #ffd9d0 0%, transparent 65%);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
+  /* The two columns every heading and list on the site lines up with. */
+  --halves: minmax(0, 1.35fr) minmax(0, 1fr);
+  --gap: clamp(6.5rem, 14vw, 12rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #070405;
+    --panel: #1c1214;
+    --ink: #fff1e8;
+    --soft: #b9a196;
+    --faint: #6d5349;
+    --line: #33231f;
+    --brand: #ff8a3d;
+    --brand-text: #ff9a55;
+    --wash: radial-gradient(80vw 70vh at 88% -8%, #3a1608 0%, transparent 62%),
+      radial-gradient(70vw 60vh at -10% 100%, #1b1030 0%, transparent 62%);
+  }
+
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #070405;
+  --panel: #1c1214;
+  --ink: #fff1e8;
+  --soft: #b9a196;
+  --faint: #6d5349;
+  --line: #33231f;
+  --brand: #ff8a3d;
+  --brand-text: #ff9a55;
+  --wash: radial-gradient(80vw 70vh at 88% -8%, #3a1608 0%, transparent 62%),
+    radial-gradient(70vw 60vh at -10% 100%, #1b1030 0%, transparent 62%);
+}
+
+/* -------------------------------------------------------------------- base */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+html {
+  overscroll-behavior-x: none;
+  overflow-x: clip;
+  scroll-padding-top: 4.5rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+/* Big monitors get bigger type, not just wider margins. */
+@media (min-width: 1800px) {
+  html {
+    font-size: clamp(100%, 0.9vw, 150%);
+  }
+
+}
+html.locked {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+}
+html {
+  background: var(--bg);
+}
+body {
+  color: var(--ink);
+  font: 400 1.0625rem/1.55 var(--font), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  /* A sideways swipe turns the shape. It must not send anyone back a page. */
+  overscroll-behavior-x: none;
+  touch-action: pan-y pinch-zoom;
+  overflow-x: clip;
+}
+img,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+img,
+video {
+  height: auto;
+}
+a {
+  color: inherit;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+::selection {
+  background: var(--brand);
+  color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 620;
+  font-stretch: 108%;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.9rem, 7.1vw, 7rem);
+}
+h2 {
+  font-size: clamp(2.3rem, 5vw, 4.6rem);
+}
+h3 {
+  font-size: 1.4rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 88rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.lead {
+  font-size: clamp(1.125rem, 1.5vw, 1.35rem);
+  line-height: 1.45;
+  color: var(--soft);
+  max-width: 34em;
+  text-wrap: pretty;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 0.5rem;
+  transform: translateY(-200%);
+}
+.skip:focus {
+  transform: none;
+}
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.875rem;
+  padding: 0.6rem 1.35rem;
+  border-radius: 99rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 550;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    transform 0.35s var(--ease),
+    font-stretch 0.35s var(--ease),
+    opacity 0.2s;
+}
+.btn.quiet {
+  background: transparent;
+  color: inherit;
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 32%, transparent);
+}
+.btn:active {
+  transform: scale(0.96);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--brand);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+}
+p > .text-link {
+  display: inline;
+}
+
+/* --------------------------------------------------------------------- nav */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 3.75rem;
+}
+
+.nav::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -0.75rem;
+  background: linear-gradient(var(--bg) 80%, transparent);
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+.nav-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 100%;
+}
+.logo {
+  font-size: 1.3rem;
+  font-weight: 640;
+  font-stretch: 108%;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+  padding-block: 0.5rem;
+}
+.logo {
+  flex: none;
+}
+.logo span {
+  color: var(--brand);
+}
+.nav nav a {
+  text-decoration: none;
+}
+/* Where you are, next to who you are with. */
+.crumb {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  margin-right: auto;
+  padding-left: 0.6rem;
+  color: var(--soft);
+  white-space: nowrap;
+}
+.crumb > * {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+  animation: crumb-in 0.45s var(--ease);
+}
+.crumb > *::before {
+  content: "/";
+  margin-inline: 0.1rem 0.6rem;
+  color: var(--faint);
+}
+.crumb > * + *::before {
+  margin-left: 0.6rem;
+}
+.crumb > :last-child {
+  color: var(--ink);
+  font-weight: 550;
+}
+.crumb a:hover {
+  color: var(--ink);
+}
+/* Phones have room for one name, so they get the most exact one. */
+@media (max-width: 759.98px) {
+  .crumb > :not(:last-child) {
+    display: none;
+  }
+  .crumb > :last-child {
+    display: block;
+    overflow: hidden;
+    line-height: 2.75rem;
+    text-overflow: ellipsis;
+  }
+  .crumb > :last-child::before {
+    margin-left: 0;
+  }
+
+}
+@keyframes crumb-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+/* The icon lines up with the margin, not the invisible button around it. */
+@media (min-width: 760px) {
+  .nav-bar > .theme {
+    margin-right: -0.75rem;
+  }
+
+}
+.round {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border-radius: 50%;
+}
+.theme .icon:first-child {
+  display: none;
+}
+:root[data-theme="dark"] .theme .icon:first-child {
+  display: block;
+}
+:root[data-theme="dark"] .theme .icon:last-child {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme .icon:first-child {
+    display: block;
+  }
+  :root:not([data-theme="light"]) .theme .icon:last-child {
+    display: none;
+  }
+
+}
+@media (min-width: 760px) {
+  .burger {
+    display: none;
+  }
+  .nav nav {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .nav nav a {
+    padding: 0.55rem 0.8rem;
+    font-size: 1rem;
+    color: var(--soft);
+    transition: color 0.2s;
+  }
+  .nav nav a:hover,
+.nav nav a[aria-current] {
+    color: var(--ink);
+  }
+
+}
+@media (max-width: 759.98px) {
+  .nav-bar {
+    padding-right: calc(var(--gutter) - 0.75rem);
+  }
+  .nav nav {
+    position: fixed;
+    inset: 3.75rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1.5rem var(--gutter);
+    background: var(--bg);
+    overflow-y: auto;
+    visibility: hidden;
+    clip-path: inset(0 0 100% 0);
+    transition:
+      clip-path 0.45s var(--ease),
+      visibility 0s 0.45s;
+  }
+  .nav[data-open="true"]::before {
+    opacity: 1;
+    animation: none;
+  }
+  .nav[data-open="true"] nav {
+    visibility: visible;
+    clip-path: inset(0);
+    transition: clip-path 0.45s var(--ease);
+  }
+  .nav nav a {
+    padding-block: 0.55rem;
+    font-size: 2.3rem;
+    font-weight: 620;
+    font-stretch: 108%;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+  }
+
+}
+
+/* ------------------------------------------------------------- inner pages */
+
+.page {
+  padding-block: clamp(3rem, 8vw, 7rem) clamp(4rem, 9vw, 8rem);
+}
+.case-head {
+  display: grid;
+  gap: 1.35rem;
+}
+.case-head h1 {
+  font-size: clamp(3rem, 11vw, 10rem);
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+  width: fit-content;
+  max-width: 100%;
+}
+.case-line {
+  font-size: clamp(1.4rem, 2.8vw, 2.4rem);
+  font-weight: 550;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  max-width: 24em;
+  text-wrap: balance;
+}
+.case-head + .wrap {
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+/* ------------------------------------------------------------------ motion */
+/* Scroll effects run on the compositor. Browsers without support simply show */
+/* the finished state.                                                        */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes lift {
+      from {
+        opacity: 0;
+        transform: perspective(900px) translateY(60%) rotateX(-55deg);
+      }
+    }
+    .nav::before {
+      animation: ground linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 25vh;
+    }
+    .nav[data-home="true"]::before {
+      animation-range: 480vh 530vh;
+    }
+    @keyframes ground {
+      from {
+        opacity: 0;
+      }
+    }
+  
+}
+
+}
+
+::view-transition-group(glide) {
+  animation-duration: 0.55s;
+  animation-timing-function: var(--ease);
+}
+.theme-wipe::view-transition-old(root),
+.theme-wipe::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+*::before,
+*::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+/* ------------------------------------------------------------------- print */
+
+@media print {
+  *,
+*::before,
+*::after {
+    animation: none !important;
+  }
+  /* Paper is always light, whatever theme the visitor picked. */
+  :root:root:root:root {
+    color-scheme: light;
+    --bg: #fff;
+    --ink: #000;
+    --soft: #333;
+    --line: #ccc;
+  }
+  .nav,
+.skip {
+    display: none;
+  }
+  @page {
+    margin: 12mm 14mm;
+  }
+  html {
+    background: #fff;
+  }
+  body {
+    font-size: 9pt;
+    line-height: 1.36;
+  }
+  .page,
+.wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+}
+
+/* -------------------------------------------------------------- only in Mizan */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--wash);
+}
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.5rem;
+  justify-content: space-between;
+  padding-block: 1.75rem 2.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--soft);
+}
+.foot p:last-child {
+  display: flex;
+  gap: 1.75rem;
+}
+.foot a {
+  text-decoration-color: var(--brand);
+  text-underline-offset: 0.28em;
+}
+main:has(> .mz-book) ~ .foot {
+  max-width: none;
+}

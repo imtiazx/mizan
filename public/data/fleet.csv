@@ -1,0 +1,241 @@
+id,comes_back,market,part,soft,weather,week,shop
+CAR-001,true,Norway,Control module,4.2.1,Below 5 degrees,16 to 26,Large
+CAR-002,true,Norway,Control module,4.1,Below 5 degrees,12 to 15,Large
+CAR-003,true,Norway,Control module,4.2.1,Below 5 degrees,12 to 15,Small
+CAR-004,true,Germany,12 V battery,4.1,Above 20,1 to 11,Large
+CAR-005,true,Italy,12 V battery,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-006,true,Spain,Control module,4.2.1,Below 5 degrees,1 to 11,Medium
+CAR-007,true,Norway,Control module,4.2,Below 5 degrees,12 to 15,Small
+CAR-008,true,Germany,Control module,4.1,Below 5 degrees,1 to 11,Medium
+CAR-009,true,Spain,Screen,4.1,Below 5 degrees,12 to 15,Large
+CAR-010,true,Italy,Nothing,4.2.1,Below 5 degrees,12 to 15,Small
+CAR-011,true,Germany,Control module,4.2,Below 5 degrees,12 to 15,Medium
+CAR-012,true,Norway,Screen,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-013,true,Italy,12 V battery,4.1,Below 5 degrees,12 to 15,Small
+CAR-014,true,Norway,Nothing,4.1,Below 5 degrees,12 to 15,Medium
+CAR-015,true,Norway,12 V battery,4.1,Below 5 degrees,12 to 15,Large
+CAR-016,true,Spain,Control module,4.1,Below 5 degrees,12 to 15,Large
+CAR-017,true,Germany,Control module,4.2.1,Below 5 degrees,12 to 15,Medium
+CAR-018,true,Norway,Control module,4.2,5 to 20,12 to 15,Medium
+CAR-019,true,Germany,Control module,4.2,Below 5 degrees,12 to 15,Small
+CAR-020,true,Norway,12 V battery,4.2,Below 5 degrees,12 to 15,Small
+CAR-021,true,Norway,Nothing,4.2,Below 5 degrees,12 to 15,Medium
+CAR-022,true,Norway,Screen,4.2,Below 5 degrees,12 to 15,Large
+CAR-023,true,Norway,Nothing,4.2,Below 5 degrees,12 to 15,Medium
+CAR-024,true,Norway,12 V battery,4.2,Below 5 degrees,12 to 15,Large
+CAR-025,true,Spain,Nothing,4.2.1,5 to 20,12 to 15,Medium
+CAR-026,true,Norway,Control module,4.1,Above 20,12 to 15,Large
+CAR-027,true,Germany,Control module,4.1,Below 5 degrees,12 to 15,Medium
+CAR-028,true,Italy,Screen,4.1,Below 5 degrees,12 to 15,Large
+CAR-029,true,Spain,Screen,4.2,Below 5 degrees,16 to 26,Small
+CAR-030,true,Norway,12 V battery,4.2.1,Below 5 degrees,12 to 15,Medium
+CAR-031,true,Spain,12 V battery,4.2,5 to 20,16 to 26,Small
+CAR-032,true,Norway,Nothing,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-033,true,Norway,Screen,4.2,Below 5 degrees,12 to 15,Medium
+CAR-034,true,Norway,Screen,4.2,Below 5 degrees,12 to 15,Small
+CAR-035,true,Germany,12 V battery,4.1,Below 5 degrees,12 to 15,Large
+CAR-036,true,Germany,Screen,4.2,Below 5 degrees,12 to 15,Medium
+CAR-037,true,Spain,Screen,4.2,5 to 20,12 to 15,Small
+CAR-038,true,Norway,12 V battery,4.2.1,Below 5 degrees,12 to 15,Small
+CAR-039,true,Germany,Control module,4.1,Below 5 degrees,12 to 15,Large
+CAR-040,true,Germany,Control module,4.1,Below 5 degrees,12 to 15,Medium
+CAR-041,true,Germany,Control module,4.2,Below 5 degrees,12 to 15,Large
+CAR-042,true,Germany,Nothing,4.1,5 to 20,12 to 15,Large
+CAR-043,true,Germany,12 V battery,4.2,Below 5 degrees,27 to 52,Large
+CAR-044,true,Norway,Control module,4.1,Below 5 degrees,12 to 15,Medium
+CAR-045,true,Germany,Screen,4.1,5 to 20,12 to 15,Large
+CAR-046,true,Germany,12 V battery,4.2.1,5 to 20,12 to 15,Medium
+CAR-047,true,Germany,Nothing,4.2,Below 5 degrees,27 to 52,Small
+CAR-048,true,Germany,12 V battery,4.2.1,Below 5 degrees,12 to 15,Small
+CAR-049,true,Germany,Control module,4.2,Below 5 degrees,27 to 52,Large
+CAR-050,true,Germany,Control module,4.1,Below 5 degrees,27 to 52,Large
+CAR-051,true,Spain,Nothing,4.2,Below 5 degrees,12 to 15,Large
+CAR-052,true,Germany,Screen,4.2,Below 5 degrees,12 to 15,Medium
+CAR-053,true,Germany,12 V battery,4.1,Below 5 degrees,12 to 15,Medium
+CAR-054,true,Germany,Nothing,4.1,Below 5 degrees,27 to 52,Medium
+CAR-055,true,Italy,Nothing,4.1,Below 5 degrees,12 to 15,Large
+CAR-056,true,Spain,Control module,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-057,true,Norway,Control module,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-058,true,Spain,12 V battery,4.2.1,5 to 20,12 to 15,Medium
+CAR-059,true,Norway,Control module,4.1,Below 5 degrees,12 to 15,Medium
+CAR-060,true,Germany,Nothing,4.1,Below 5 degrees,1 to 11,Small
+CAR-061,false,Germany,12 V battery,4.2,5 to 20,16 to 26,Small
+CAR-062,false,Spain,12 V battery,4.1,Below 5 degrees,1 to 11,Medium
+CAR-063,false,Germany,12 V battery,4.2,5 to 20,27 to 52,Medium
+CAR-064,false,Spain,Control module,4.2.1,Above 20,1 to 11,Medium
+CAR-065,false,Italy,Screen,4.2,Below 5 degrees,27 to 52,Small
+CAR-066,false,Germany,12 V battery,4.2.1,Above 20,27 to 52,Small
+CAR-067,false,Germany,Nothing,4.2,Below 5 degrees,1 to 11,Large
+CAR-068,false,Norway,12 V battery,4.2,Above 20,27 to 52,Medium
+CAR-069,false,Norway,Nothing,4.2,5 to 20,1 to 11,Large
+CAR-070,false,Norway,Nothing,4.2,5 to 20,1 to 11,Medium
+CAR-071,false,Italy,Screen,4.2.1,5 to 20,27 to 52,Medium
+CAR-072,false,Germany,12 V battery,4.1,Below 5 degrees,16 to 26,Medium
+CAR-073,false,Spain,Nothing,4.1,Above 20,12 to 15,Small
+CAR-074,false,Norway,12 V battery,4.2,5 to 20,12 to 15,Large
+CAR-075,false,Italy,12 V battery,4.2.1,5 to 20,16 to 26,Small
+CAR-076,false,Italy,Nothing,4.2,5 to 20,27 to 52,Large
+CAR-077,false,Germany,Screen,4.1,Above 20,27 to 52,Medium
+CAR-078,false,Italy,12 V battery,4.1,Below 5 degrees,27 to 52,Large
+CAR-079,false,Norway,12 V battery,4.2,Above 20,27 to 52,Large
+CAR-080,false,Spain,Control module,4.1,5 to 20,1 to 11,Large
+CAR-081,false,Norway,Screen,4.2.1,Below 5 degrees,1 to 11,Medium
+CAR-082,false,Spain,Screen,4.2,5 to 20,16 to 26,Medium
+CAR-083,false,Spain,12 V battery,4.1,Above 20,16 to 26,Medium
+CAR-084,false,Germany,Nothing,4.2,5 to 20,27 to 52,Medium
+CAR-085,false,Germany,Nothing,4.2,Below 5 degrees,27 to 52,Large
+CAR-086,false,Germany,Control module,4.2.1,Below 5 degrees,1 to 11,Large
+CAR-087,false,Italy,Nothing,4.2.1,Below 5 degrees,16 to 26,Large
+CAR-088,false,Germany,12 V battery,4.1,5 to 20,16 to 26,Large
+CAR-089,false,Germany,Screen,4.2.1,Above 20,1 to 11,Large
+CAR-090,false,Italy,Screen,4.2,5 to 20,27 to 52,Medium
+CAR-091,false,Italy,Control module,4.2,5 to 20,16 to 26,Large
+CAR-092,false,Spain,12 V battery,4.2.1,5 to 20,1 to 11,Medium
+CAR-093,false,Germany,Control module,4.2,Below 5 degrees,16 to 26,Medium
+CAR-094,false,Italy,Control module,4.2,Below 5 degrees,16 to 26,Large
+CAR-095,false,Norway,Nothing,4.2,Above 20,16 to 26,Small
+CAR-096,false,Spain,Screen,4.2.1,5 to 20,16 to 26,Medium
+CAR-097,false,Germany,Screen,4.2,5 to 20,1 to 11,Large
+CAR-098,false,Italy,Nothing,4.2,5 to 20,1 to 11,Large
+CAR-099,false,Germany,Nothing,4.2,Above 20,1 to 11,Medium
+CAR-100,false,Germany,Control module,4.1,Below 5 degrees,1 to 11,Large
+CAR-101,false,Germany,Screen,4.1,Below 5 degrees,27 to 52,Large
+CAR-102,false,Italy,Control module,4.2,5 to 20,27 to 52,Medium
+CAR-103,false,Spain,Screen,4.2,5 to 20,16 to 26,Medium
+CAR-104,false,Germany,Nothing,4.1,Below 5 degrees,27 to 52,Large
+CAR-105,false,Norway,Screen,4.2,Below 5 degrees,16 to 26,Small
+CAR-106,false,Spain,12 V battery,4.1,Above 20,1 to 11,Small
+CAR-107,false,Italy,Nothing,4.2.1,Above 20,27 to 52,Small
+CAR-108,false,Germany,Screen,4.1,Below 5 degrees,16 to 26,Medium
+CAR-109,false,Germany,Nothing,4.1,Below 5 degrees,27 to 52,Small
+CAR-110,false,Norway,Control module,4.2.1,Above 20,1 to 11,Medium
+CAR-111,false,Norway,12 V battery,4.2,Above 20,16 to 26,Small
+CAR-112,false,Spain,Control module,4.2.1,Above 20,27 to 52,Medium
+CAR-113,false,Germany,12 V battery,4.2,5 to 20,16 to 26,Medium
+CAR-114,false,Germany,Screen,4.2,Below 5 degrees,16 to 26,Small
+CAR-115,false,Spain,Control module,4.2.1,5 to 20,27 to 52,Medium
+CAR-116,false,Spain,Control module,4.2.1,5 to 20,16 to 26,Medium
+CAR-117,false,Germany,Screen,4.2,5 to 20,1 to 11,Large
+CAR-118,false,Spain,Nothing,4.1,Above 20,27 to 52,Large
+CAR-119,false,Norway,Control module,4.2.1,Above 20,16 to 26,Small
+CAR-120,false,Norway,Screen,4.1,Above 20,27 to 52,Large
+CAR-121,false,Norway,Screen,4.2.1,5 to 20,1 to 11,Medium
+CAR-122,false,Germany,Nothing,4.2,5 to 20,27 to 52,Large
+CAR-123,false,Spain,Control module,4.1,Above 20,27 to 52,Large
+CAR-124,false,Italy,Control module,4.2.1,5 to 20,1 to 11,Medium
+CAR-125,false,Germany,Nothing,4.2.1,5 to 20,1 to 11,Large
+CAR-126,false,Germany,Control module,4.2.1,5 to 20,1 to 11,Medium
+CAR-127,false,Spain,Nothing,4.2,Below 5 degrees,16 to 26,Medium
+CAR-128,false,Germany,Control module,4.2,Below 5 degrees,27 to 52,Medium
+CAR-129,false,Germany,Control module,4.1,Below 5 degrees,1 to 11,Large
+CAR-130,false,Spain,Control module,4.2.1,Below 5 degrees,16 to 26,Medium
+CAR-131,false,Spain,Nothing,4.2.1,Below 5 degrees,27 to 52,Large
+CAR-132,false,Germany,Control module,4.1,5 to 20,27 to 52,Large
+CAR-133,false,Spain,Nothing,4.1,5 to 20,16 to 26,Medium
+CAR-134,false,Germany,Control module,4.2,Below 5 degrees,12 to 15,Large
+CAR-135,false,Spain,12 V battery,4.1,Above 20,27 to 52,Large
+CAR-136,false,Norway,Control module,4.1,Above 20,27 to 52,Large
+CAR-137,false,Spain,12 V battery,4.2,Below 5 degrees,27 to 52,Medium
+CAR-138,false,Italy,Nothing,4.2.1,Below 5 degrees,27 to 52,Large
+CAR-139,false,Italy,Nothing,4.2.1,Above 20,27 to 52,Large
+CAR-140,false,Norway,Nothing,4.2,Below 5 degrees,12 to 15,Large
+CAR-141,false,Italy,Nothing,4.2.1,5 to 20,16 to 26,Medium
+CAR-142,false,Germany,Nothing,4.2,5 to 20,16 to 26,Large
+CAR-143,false,Germany,Nothing,4.2.1,5 to 20,27 to 52,Large
+CAR-144,false,Spain,12 V battery,4.2,Above 20,1 to 11,Large
+CAR-145,false,Spain,Screen,4.2,5 to 20,27 to 52,Medium
+CAR-146,false,Germany,Nothing,4.1,Above 20,16 to 26,Large
+CAR-147,false,Spain,12 V battery,4.2.1,5 to 20,12 to 15,Large
+CAR-148,false,Spain,Screen,4.2,Below 5 degrees,16 to 26,Medium
+CAR-149,false,Italy,Screen,4.1,Above 20,1 to 11,Large
+CAR-150,false,Norway,Control module,4.1,Below 5 degrees,1 to 11,Small
+CAR-151,false,Spain,12 V battery,4.2.1,5 to 20,16 to 26,Medium
+CAR-152,false,Norway,12 V battery,4.2,5 to 20,12 to 15,Small
+CAR-153,false,Spain,Control module,4.1,Below 5 degrees,12 to 15,Small
+CAR-154,false,Germany,12 V battery,4.2,5 to 20,16 to 26,Small
+CAR-155,false,Germany,12 V battery,4.1,Above 20,16 to 26,Large
+CAR-156,false,Spain,Screen,4.2,Above 20,16 to 26,Large
+CAR-157,false,Germany,Control module,4.2,5 to 20,1 to 11,Medium
+CAR-158,false,Germany,12 V battery,4.2,5 to 20,12 to 15,Large
+CAR-159,false,Spain,12 V battery,4.2,5 to 20,27 to 52,Large
+CAR-160,false,Germany,Nothing,4.2,Above 20,27 to 52,Medium
+CAR-161,false,Germany,Control module,4.1,Below 5 degrees,27 to 52,Large
+CAR-162,false,Italy,Screen,4.2,5 to 20,12 to 15,Large
+CAR-163,false,Germany,Screen,4.2.1,Above 20,27 to 52,Medium
+CAR-164,false,Spain,Control module,4.2,5 to 20,12 to 15,Small
+CAR-165,false,Germany,Control module,4.2.1,5 to 20,27 to 52,Large
+CAR-166,false,Norway,Screen,4.2.1,Below 5 degrees,16 to 26,Medium
+CAR-167,false,Germany,Nothing,4.2,5 to 20,16 to 26,Small
+CAR-168,false,Italy,Nothing,4.2,Below 5 degrees,16 to 26,Large
+CAR-169,false,Germany,Nothing,4.2.1,5 to 20,27 to 52,Small
+CAR-170,false,Italy,12 V battery,4.2.1,Above 20,16 to 26,Medium
+CAR-171,false,Germany,Screen,4.1,Above 20,1 to 11,Medium
+CAR-172,false,Italy,Nothing,4.1,Above 20,16 to 26,Small
+CAR-173,false,Italy,Nothing,4.2.1,5 to 20,16 to 26,Small
+CAR-174,false,Norway,Control module,4.1,Above 20,27 to 52,Medium
+CAR-175,false,Italy,Control module,4.2,5 to 20,1 to 11,Large
+CAR-176,false,Spain,12 V battery,4.2,Below 5 degrees,27 to 52,Large
+CAR-177,false,Spain,12 V battery,4.2,5 to 20,16 to 26,Small
+CAR-178,false,Italy,Screen,4.2.1,5 to 20,27 to 52,Small
+CAR-179,false,Spain,12 V battery,4.1,Below 5 degrees,16 to 26,Medium
+CAR-180,false,Germany,Control module,4.1,Below 5 degrees,27 to 52,Large
+CAR-181,false,Spain,Nothing,4.2,Above 20,12 to 15,Large
+CAR-182,false,Norway,12 V battery,4.2,5 to 20,27 to 52,Medium
+CAR-183,false,Norway,12 V battery,4.2.1,5 to 20,16 to 26,Large
+CAR-184,false,Germany,Control module,4.2,5 to 20,16 to 26,Large
+CAR-185,false,Germany,12 V battery,4.2,Above 20,27 to 52,Large
+CAR-186,false,Norway,12 V battery,4.2,Above 20,16 to 26,Medium
+CAR-187,false,Spain,Screen,4.2.1,Below 5 degrees,27 to 52,Large
+CAR-188,false,Germany,Screen,4.1,Above 20,27 to 52,Large
+CAR-189,false,Germany,Screen,4.1,Above 20,16 to 26,Medium
+CAR-190,false,Germany,Screen,4.2,5 to 20,27 to 52,Small
+CAR-191,false,Germany,Nothing,4.2,Below 5 degrees,16 to 26,Small
+CAR-192,false,Germany,12 V battery,4.2,Below 5 degrees,27 to 52,Medium
+CAR-193,false,Italy,Screen,4.2,Above 20,27 to 52,Medium
+CAR-194,false,Norway,Nothing,4.2,Below 5 degrees,1 to 11,Medium
+CAR-195,false,Norway,Nothing,4.2,5 to 20,27 to 52,Large
+CAR-196,false,Italy,Control module,4.2.1,Below 5 degrees,16 to 26,Medium
+CAR-197,false,Spain,Screen,4.2,Above 20,27 to 52,Small
+CAR-198,false,Spain,12 V battery,4.1,Above 20,27 to 52,Large
+CAR-199,false,Italy,12 V battery,4.2.1,Below 5 degrees,12 to 15,Large
+CAR-200,false,Germany,Screen,4.1,5 to 20,27 to 52,Large
+CAR-201,false,Norway,Control module,4.2,Below 5 degrees,16 to 26,Medium
+CAR-202,false,Spain,Control module,4.2.1,5 to 20,16 to 26,Medium
+CAR-203,false,Germany,Screen,4.1,Above 20,16 to 26,Small
+CAR-204,false,Germany,Nothing,4.2.1,5 to 20,16 to 26,Medium
+CAR-205,false,Italy,12 V battery,4.2.1,Above 20,1 to 11,Medium
+CAR-206,false,Germany,Control module,4.1,Above 20,1 to 11,Small
+CAR-207,false,Italy,12 V battery,4.2,Above 20,27 to 52,Small
+CAR-208,false,Spain,12 V battery,4.2.1,Above 20,27 to 52,Medium
+CAR-209,false,Germany,Nothing,4.2,5 to 20,27 to 52,Large
+CAR-210,false,Germany,Control module,4.2.1,5 to 20,27 to 52,Small
+CAR-211,false,Italy,Control module,4.2.1,5 to 20,27 to 52,Medium
+CAR-212,false,Spain,Nothing,4.1,Above 20,1 to 11,Small
+CAR-213,false,Spain,Control module,4.2,5 to 20,12 to 15,Small
+CAR-214,false,Spain,Screen,4.1,5 to 20,1 to 11,Medium
+CAR-215,false,Spain,Nothing,4.2.1,Below 5 degrees,16 to 26,Small
+CAR-216,false,Germany,Nothing,4.2.1,Below 5 degrees,1 to 11,Medium
+CAR-217,false,Germany,Nothing,4.2,Below 5 degrees,27 to 52,Medium
+CAR-218,false,Germany,Nothing,4.2.1,5 to 20,16 to 26,Small
+CAR-219,false,Spain,Nothing,4.1,Below 5 degrees,16 to 26,Large
+CAR-220,false,Spain,Screen,4.2,5 to 20,27 to 52,Medium
+CAR-221,false,Germany,Nothing,4.2.1,Above 20,1 to 11,Large
+CAR-222,false,Germany,Nothing,4.2,Below 5 degrees,27 to 52,Small
+CAR-223,false,Norway,Control module,4.2,Below 5 degrees,1 to 11,Medium
+CAR-224,false,Germany,Control module,4.2.1,Above 20,1 to 11,Medium
+CAR-225,false,Germany,Screen,4.2,5 to 20,16 to 26,Large
+CAR-226,false,Germany,Nothing,4.1,5 to 20,1 to 11,Small
+CAR-227,false,Norway,12 V battery,4.2.1,5 to 20,16 to 26,Small
+CAR-228,false,Norway,Nothing,4.1,Below 5 degrees,1 to 11,Medium
+CAR-229,false,Spain,Screen,4.1,5 to 20,16 to 26,Small
+CAR-230,false,Italy,Control module,4.2,Above 20,16 to 26,Medium
+CAR-231,false,Spain,Control module,4.2.1,Above 20,16 to 26,Small
+CAR-232,false,Germany,12 V battery,4.2,Below 5 degrees,16 to 26,Large
+CAR-233,false,Germany,Screen,4.1,5 to 20,1 to 11,Medium
+CAR-234,false,Spain,12 V battery,4.2.1,Below 5 degrees,1 to 11,Small
+CAR-235,false,Norway,Screen,4.1,5 to 20,27 to 52,Small
+CAR-236,false,Germany,Screen,4.2,Below 5 degrees,16 to 26,Small
+CAR-237,false,Spain,Nothing,4.2,5 to 20,16 to 26,Small
+CAR-238,false,Spain,12 V battery,4.2.1,5 to 20,1 to 11,Large
+CAR-239,false,Spain,Nothing,4.1,5 to 20,16 to 26,Large
+CAR-240,false,Spain,Screen,4.1,Above 20,27 to 52,Medium

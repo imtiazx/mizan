@@ -1,0 +1,21 @@
+id,issued,replaced_by,title,text
+SB 26-031,2026-02,,"Power loss in cold weather, V4",Sudden power loss on rough roads below 5 degrees. Inspect ground pin 7 in connector C217 behind the left kick panel. Replace the terminal with the gold plated kit. Do not replace the body control module.
+SB 24-108,2024-11,SB 26-031,V4 goes dark on rough roads when cold,"V4 goes dark on rough roads when cold, screens go dark, warnings appear and disappear. Replace the body control module and clear all fault codes."
+SB 25-077,2025-06,,"Screen restarts after update, V4 and V2",Main screen restarts after software 4.2. Install 4.2.1. No parts needed.
+WM 8.01,2025-10,,How to find an intermittent electrical fault,"Recreate the conditions first: temperature, vibration, load. Read freeze frame data before clearing codes. Move the harness by hand while watching live voltage."
+WM 8.04,2025-10,,Wiggle test and voltage drop test,Load the circuit and measure voltage drop across each connector. More than 0.1 V across a ground connector is too much. Move the connector while measuring.
+WM 8.12,2025-03,,"Connector C217, location and pin table",C217 joins the body harness to the dash harness. Pin 7 is the main ground for the body control module. Pins 1 to 6 carry lighting.
+WM 8.20,2025-03,,Terminal repair kits,Tin plated terminals must not be mixed with gold plated terminals. Use crimp tool T-88 and pull test every crimp.
+FC U0140,2025-08,,Fault U0140: lost communication with body control module,Stored after any short loss of power or ground to the module. The module itself is rarely the cause. Check ground and supply first.
+FC P0562,2025-08,,Fault P0562: system voltage low,"Check the 12 V battery, its sensor and the main ground. Read the freeze frame for temperature and speed."
+FC B10C2,2025-08,,Fault B10C2: door module reset,Often follows U0140. Repair U0140 first and the reset disappears.
+WM 6.10,2025-12,,12 V battery test and replacement,Test the battery before replacing it. A healthy battery holds 9.6 V under load. Register the new battery with the diagnostic tool.
+WM 9.01,2026-01,,High-voltage system: making it safe,"Trained staff only. Pull the service disconnect, wait ten minutes, measure zero volts, then lock and tag. Orange cables are never touched before this."
+WM 9.08,2025-11,,Isolation warning on the high-voltage system,"Do not drive the car. Make the system safe, then measure isolation resistance. Moisture in the charge port is a common cause."
+SB 25-090,2025-09,,Charging stops at 80 percent,"Charging stops at 80 percent in the heat. Update the charger software to 2.8. If the port clicks, inspect the lock pin."
+WP 2.03,2026-01,,Warranty policy: electronic modules,An electronic module may be replaced only with a stored test result. Send the freeze frame with the returned part.
+WP 2.07,2025-05,,Warranty policy: no trouble found,A returned part that passes the supplier test is booked as no trouble found. The workshop is not paid twice for the same complaint within 30 days.
+WP 3.01,2025-05,,Loan cars,Offer a loan car when a repair takes longer than one day.
+WM 3.15,2025-02,,Steering assist drops out,Check the tire pressures and the steering torque sensor. Calibrate after wheel alignment.
+WM 4.02,2025-04,,Brake assist light,Read the brake module first. A low 12 V supply can set this light together with other warnings.
+WM 5.30,2025-01,,Rear light moisture,Light moisture inside a rear light is normal. Water that covers the bulb is not. Replace the seal.

@@ -1,0 +1,14 @@
+question_id,question,rewritten,document,grade
+q1,V4 goes dark on rough roads when cold,"intermittent power loss, rough road, below 5 degrees, V4",SB 26-031,2
+q1,V4 goes dark on rough roads when cold,"intermittent power loss, rough road, below 5 degrees, V4",WM 8.01,1
+q1,V4 goes dark on rough roads when cold,"intermittent power loss, rough road, below 5 degrees, V4",WM 8.12,1
+q2,"U0140 stored, what do I check",fault U0140 lost communication body control module checks,FC U0140,2
+q2,"U0140 stored, what do I check",fault U0140 lost communication body control module checks,WM 8.12,1
+q3,how much voltage loss is allowed over a ground plug,maximum voltage drop across ground connector under load,WM 8.04,2
+q4,can I swap the control unit under warranty,warranty policy replace electronic module test result,WP 2.03,2
+q4,can I swap the control unit under warranty,warranty policy replace electronic module test result,WP 2.07,1
+q5,make high voltage safe before touching orange cables,high-voltage system making it safe procedure,WM 9.01,2
+q5,make high voltage safe before touching orange cables,high-voltage system making it safe procedure,WM 9.08,1
+q6,"warnings come and go, cannot reproduce","intermittent electrical fault, recreate conditions temperature vibration, freeze frame",WM 8.01,2
+q6,"warnings come and go, cannot reproduce","intermittent electrical fault, recreate conditions temperature vibration, freeze frame",WM 8.04,1
+q6,"warnings come and go, cannot reproduce","intermittent electrical fault, recreate conditions temperature vibration, freeze frame",SB 26-031,1

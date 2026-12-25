@@ -1,0 +1,33 @@
+{
+  "name": "mizan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A hands-on lab for evaluating generative AI. Lives at imtiazx.com/lab/mizan",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "next build && wrangler dev",
+    "deploy": "next build && wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "check": "node scripts/check-content.mjs",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"tests/**/*.test.ts\"",
+    "data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/data.ts"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.148.0"
+  }
+}

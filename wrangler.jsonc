@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // The name in the Cloudflare dashboard must be the same.
+  "name": "mizan",
+  "compatibility_date": "2026-12-01",
+  // Everything below this address belongs to Mizan. The rest of imtiazx.com stays with the portfolio.
+  "routes": [{ "pattern": "imtiazx.com/lab/mizan*", "zone_name": "imtiazx.com" }],
+  "workers_dev": false,
+  "assets": {
+    "directory": "./out",
+    "base_path": "/lab/mizan",
+    "not_found_handling": "404-page"
+  }
+}
